@@ -2,6 +2,8 @@ import PLANTS from "./data.js";
 import { useState } from "react";
 import PlantsGrid from "./plants/PlantsGrid.jsx";
 import Cart from "./cart/Cart.jsx";
+import "./index.css";
+
 
 export default function App() {
   const [cartList, setCartList] = useState([]);

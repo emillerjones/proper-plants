@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+  color: #111;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+header {
+  padding: 1.5rem 1.5rem 0.5rem;
+}
+
+header h1,
+header p {
+  margin: 0;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.5rem;
+  padding: 0 1.5rem 1.5rem;
+  align-items: start;
+}
+
+section h2 {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+}
+
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+.plants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+  
+  /* grid-template-columns: repeat(auto-fit, minmax(280px, 380px)); */
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plant-card {
+  list-style: none;
+  background: white;
+  border: 1px solid #e5e5e5;
+  padding: 1rem;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.plant-card .plant-image {
+  font-size: 5rem;
+  text-align: center;
+  line-height: 1;
+  margin: 1rem 0 1.5rem;
+}
+
+.plant-card .plant-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.plant-card button {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #999;
+  background: #f3f3f3;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.plant-card button:hover {
+  background: #e9e9e9;
+}
+
+.cart-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cart-item {
+  list-style: none;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 0.75rem;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.cart-name {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.cart-row {
+  display: grid;
+  grid-template-columns: 95px 1fr 95px;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cart-row span {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.cart-row button {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #999;
+  background: #f3f3f3;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.cart-row button:hover {
+  background: #e9e9e9;
+}
+
+@media (max-width: 1000px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .plants-grid {
+    grid-template-columns: repeat(2, minmax(140px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .plants-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -7,17 +7,26 @@ export default function Cart({
 }) {
     return(
         <section>
-            <ol>
+            <ol className="cart-list">
                 {cart.map((cartItem) => (
                 <li
+                    className="cart-item"
                     key={cartItem.id}
                 >
-                    {cartItem.id}
+                    {/* {cartItem.id} */}
                     {cartItem.image}
                     {cartItem.name}
-                    {cartItem.quantity}
-                    <button onClick={() => increaseQuantity(cartItem)}>Increase Quantity</button>
-                    <button onClick={() => decreaseQuantity(cartItem)}>Decrease Quantity</button>
+                    <div className="cart-row">
+                        <button onClick={() => decreaseQuantity(cartItem)}>
+                            -
+                        </button>
+
+                        <span>{cartItem.quantity}</span>
+
+                        <button onClick={() => increaseQuantity(cartItem)}>
+                            +
+                        </button>
+                    </div>
                 </li>
                 ))}
             </ol>
